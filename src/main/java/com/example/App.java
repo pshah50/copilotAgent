@@ -5,10 +5,6 @@ public final class App {
     }
 
     public static void main(String[] args) {
-        System.out.println(greeting());
-    }
-
-    public static String greeting() {
-        return "Hello, Java!";
+        System.out.println("Hello, world!");
     }
 }
